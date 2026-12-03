@@ -1,0 +1,15 @@
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/CMakeFiles/rebuild_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/CMakeFiles/list_install_components.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/CMakeFiles/install.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/CMakeFiles/install/local.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/dependencies/CMakeFiles/edit_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/dependencies/CMakeFiles/rebuild_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/dependencies/CMakeFiles/list_install_components.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/dependencies/CMakeFiles/install.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/dependencies/CMakeFiles/install/local.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/packaging/CMakeFiles/edit_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/packaging/CMakeFiles/rebuild_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/packaging/CMakeFiles/list_install_components.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/packaging/CMakeFiles/install.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-rel/packaging/CMakeFiles/install/local.dir

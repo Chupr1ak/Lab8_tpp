@@ -1,0 +1,4 @@
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/pkgs/sqlite-orm_x64-windows/lib/cmake/SqliteOrm/SqliteOrmConfig.cmake
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/pkgs/sqlite-orm_x64-windows/lib/cmake/SqliteOrm/SqliteOrmConfigVersion.cmake
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/pkgs/sqlite-orm_x64-windows/include/sqlite_orm/sqlite_orm.h
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/pkgs/sqlite-orm_x64-windows/lib/cmake/SqliteOrm/SqliteOrmTargets.cmake

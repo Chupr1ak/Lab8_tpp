@@ -1,0 +1,3 @@
+C:/dev/StudentTestORM/build/CMakeFiles/StudentTestORM.dir
+C:/dev/StudentTestORM/build/CMakeFiles/edit_cache.dir
+C:/dev/StudentTestORM/build/CMakeFiles/rebuild_cache.dir

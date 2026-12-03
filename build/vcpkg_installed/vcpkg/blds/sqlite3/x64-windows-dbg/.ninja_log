@@ -1,0 +1,6 @@
+# ninja log v7
+10	136	8180326050113144	CMakeFiles/sqlite3.dir/sqlite3.rc.res	aa693ad5eacfd5fb
+6	1144	8180326050077503	CMakeFiles/sqlite3.dir/sqlite3.c.obj	5a7ed00fb87fef9c
+1144	1391	8180326063764507	sqlite3.dll	4f0bd50636e629ad
+1144	1391	8180326063764507	sqlite3.lib	4f0bd50636e629ad
+1397	1601	8180326063995630	CMakeFiles/install.util	df3839c7f7ef2404

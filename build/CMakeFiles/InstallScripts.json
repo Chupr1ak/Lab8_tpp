@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/StudentTestORM/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

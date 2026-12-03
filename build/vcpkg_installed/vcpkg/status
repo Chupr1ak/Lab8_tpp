@@ -1,0 +1,40 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 41485abe339954d0035e2817749e2c78e5c010a76b8ef38bf0c6c7f00d3c4bb2
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ce6c6b86150db8d7c5e54ee402301766ff7150bf126b16e44afcd1bd9924330e
+Status: install ok installed
+
+Package: sqlite3
+Version: 3.54.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e40c31f4cabf1038ea8bb185ab1e2a248f230766fddd7319a356e1bf57ca4f02
+Description: SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+Default-Features: json1
+Status: install ok installed
+
+Package: sqlite3
+Feature: json1
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable JSON functionality for sqlite3
+Status: install ok installed
+
+Package: sqlite-orm
+Version: 1.9.1
+Depends: sqlite3, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6a4b0aacaaedf518410bf91b9541815f2b80879149b03d43668f6fbf3ae5b69d
+Description: SQLite ORM light header only library for modern C++
+Status: install ok installed
+

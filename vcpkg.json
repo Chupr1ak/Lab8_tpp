@@ -1,0 +1,9 @@
+{
+  "name": "student-test-orm",
+  "version-string": "1.0.0",
+  "builtin-baseline": "1c690c20c9d0a0bb0e659468556bed30eaf6a90a",
+  "dependencies": [
+    "sqlite3",
+    "sqlite-orm"
+  ]
+}

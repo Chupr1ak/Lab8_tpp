@@ -1,0 +1,7 @@
+Package: sqlite-orm
+Version: 1.9.1
+Depends: sqlite3, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6a4b0aacaaedf518410bf91b9541815f2b80879149b03d43668f6fbf3ae5b69d
+Description: SQLite ORM light header only library for modern C++

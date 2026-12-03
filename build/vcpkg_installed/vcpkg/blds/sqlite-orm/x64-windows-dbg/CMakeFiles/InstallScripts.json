@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-dbg/cmake_install.cmake",
+		"C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-dbg/dependencies/cmake_install.cmake",
+		"C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite-orm/x64-windows-dbg/packaging/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

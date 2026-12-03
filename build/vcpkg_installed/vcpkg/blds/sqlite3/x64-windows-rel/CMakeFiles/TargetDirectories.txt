@@ -1,0 +1,6 @@
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/sqlite3.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/rebuild_cache.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/list_install_components.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/install.dir
+C:/dev/StudentTestORM/build/vcpkg_installed/vcpkg/blds/sqlite3/x64-windows-rel/CMakeFiles/install/local.dir

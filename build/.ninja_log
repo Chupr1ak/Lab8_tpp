@@ -1,0 +1,10 @@
+# ninja log v7
+28	2673	8180328730272568	CMakeFiles/StudentTestORM.dir/src/RepositoryDemo.cpp.obj	3902f932489e193
+20	3008	8180328730218213	CMakeFiles/StudentTestORM.dir/src/TestResultDao.cpp.obj	ab52cbb202d5a452
+24	3114	8180328730252527	CMakeFiles/StudentTestORM.dir/src/TestData.cpp.obj	d4d1efc9f0ebcf3e
+16	3476	8180328730129695	CMakeFiles/StudentTestORM.dir/src/SQLiteStudentRepository.cpp.obj	8ac45f20f408526b
+32	3703	8180328730330302	CMakeFiles/StudentTestORM.dir/src/QueryDemo.cpp.obj	7711f83df96706ba
+5	3724	8180328730059522	CMakeFiles/StudentTestORM.dir/src/main.cpp.obj	686bb2cf304a0359
+12	3994	8180328730129695	CMakeFiles/StudentTestORM.dir/src/ComparisonDemo.cpp.obj	36bbed9f95626ae8
+36	4711	8180328730374975	CMakeFiles/StudentTestORM.dir/src/TransactionDemo.cpp.obj	de462650ae41b83f
+4711	5588	8180328777128787	StudentTestORM.exe	ebf11ed3658f3d52
